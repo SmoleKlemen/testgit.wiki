@@ -8,3 +8,8 @@ TestGit je nakupovalna spletna stran z raznimi pripomočki za lažjo in učinkov
 
 * Pomagat ustvarit nakupovalno stran, katera bo tebi ustrezala.
 * Pridobit izkušenj, ki ti bodo pomagali v prihodnjih projektah.
+
+### Uporabni linki:
+
+* Link1
+* Link2
